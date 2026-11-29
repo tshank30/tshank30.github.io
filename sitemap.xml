@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://fastcleaner.in/blog/best-free-android-cleaner-apps.html</loc>
@@ -115,5 +115,17 @@
   <url>
     <loc>https://fastcleaner.in/blog/should-i-buy-a-new-phone.html</loc>
     <lastmod>2026-11-21</lastmod>
+  </url>
+  <url>
+    <loc>https://fastcleaner.in/blog/duplicate-vs-similar-photos.html</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://fastcleaner.in/blog/iphone-storage-vs-icloud-storage.html</loc>
+    <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>https://fastcleaner.in/blog/google-photos-free-up-space-vs-delete.html</loc>
+    <lastmod>2026-11-26</lastmod>
   </url>
 </urlset>
