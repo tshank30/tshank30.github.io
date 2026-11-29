@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fastcleaner.in/sitemap.xml
+Sitemap: https://tshank30.github.io/sitemap.xml
