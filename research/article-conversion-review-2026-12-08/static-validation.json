@@ -1,0 +1,101 @@
+{
+  "articles": [
+    {
+      "article": "iphone-storage-full",
+      "platform": "ios",
+      "title": "iPhone Storage Full? Find Space to Recover",
+      "descriptionLength": 145
+    },
+    {
+      "article": "how-to-free-up-iphone-storage",
+      "platform": "ios",
+      "title": "How to Free Up iPhone Storage: 10 Methods",
+      "descriptionLength": 152
+    },
+    {
+      "article": "delete-duplicate-photos-iphone",
+      "platform": "ios",
+      "title": "How to Find and Delete Duplicate Photos on iPhone",
+      "descriptionLength": 155
+    },
+    {
+      "article": "duplicate-photos-not-showing-iphone",
+      "platform": "ios",
+      "title": "Duplicate Photos Not Showing on iPhone? What to Try",
+      "descriptionLength": 159
+    },
+    {
+      "article": "duplicate-vs-similar-photos",
+      "platform": "both",
+      "title": "Duplicate vs. Similar Photos: What Should You Keep?",
+      "descriptionLength": 158
+    },
+    {
+      "article": "iphone-storage-full-after-deleting-photos",
+      "platform": "ios",
+      "title": "iPhone Storage Still Full After Deleting Photos?",
+      "descriptionLength": 155
+    },
+    {
+      "article": "iphone-storage-vs-icloud-storage",
+      "platform": "ios",
+      "title": "iPhone Storage vs. iCloud: Which Space Is Full?",
+      "descriptionLength": 147
+    },
+    {
+      "article": "google-photos-free-up-space-vs-delete",
+      "platform": "both",
+      "title": "Google Photos Free Up Space vs. Delete: Which One?",
+      "descriptionLength": 158
+    },
+    {
+      "article": "compress-videos-iphone",
+      "platform": "ios",
+      "title": "How to Compress Videos on iPhone with Fast Cleaner",
+      "descriptionLength": 149
+    },
+    {
+      "article": "find-large-videos-phone-storage",
+      "platform": "both",
+      "title": "Find Large Videos Taking Up Phone Storage",
+      "descriptionLength": 158
+    },
+    {
+      "article": "video-compression-quality-comparison",
+      "platform": "ios",
+      "title": "Does Video Compression Reduce Quality? Compare It",
+      "descriptionLength": 151
+    },
+    {
+      "article": "can-photo-cleaner-see-private-photos",
+      "platform": "both",
+      "title": "Can a Photo Cleaner See Your Private Photos?",
+      "descriptionLength": 157
+    },
+    {
+      "article": "ai-privacy-on-device-photo-cleaner",
+      "platform": "both",
+      "title": "Does an AI Photo Cleaner Upload Your Photos?",
+      "descriptionLength": 146
+    },
+    {
+      "article": "are-photo-cleaner-apps-safe",
+      "platform": "both",
+      "title": "Are Photo Cleaner Apps Safe? 5 Checks Before Use",
+      "descriptionLength": 149
+    },
+    {
+      "article": "should-i-buy-a-new-phone",
+      "platform": "both",
+      "title": "Should I Buy a New Phone or Clean Up This One?",
+      "descriptionLength": 154
+    },
+    {
+      "article": "rising-phone-cloud-storage-costs",
+      "platform": "both",
+      "title": "Rising Phone Prices and Cloud Bills: Where Cleanup Helps",
+      "descriptionLength": 152
+    }
+  ],
+  "errors": []
+}

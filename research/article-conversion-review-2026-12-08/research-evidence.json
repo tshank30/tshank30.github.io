@@ -1,0 +1,65 @@
+{
+  "reviewDate": "2026-12-08",
+  "scope": "17 published blog URLs in sitemap;16 revised; recent cleanup-before-upgrading article retained",
+  "audit": {
+    "id": "81d90a37-0351-4287-944e-42c713504309",
+    "pages": 30,
+    "findings": 27,
+    "critical": 0,
+    "warning": 0,
+    "informational": 27
+  },
+  "keywordEvidence": {
+    "market": "US",
+    "reuse": "OpenSEO metrics retrieved earlier in this session; no repeat purchase",
+    "rows": [
+      {
+        "keyword": "phone storage full",
+        "monthlyEstimate": 720,
+        "difficulty": 17
+      },
+      {
+        "keyword": "free up phone storage",
+        "monthlyEstimate": 720,
+        "difficulty": 18
+      },
+      {
+        "keyword": "clean phone storage",
+        "monthlyEstimate": 9900,
+        "difficulty": 2
+      }
+    ],
+    "limitations": "Overlapping query variants; not visit or install forecasts. Fresh ranked-keyword lookup refused for insufficient credits."
+  },
+  "searchConsole": {
+    "property": "https://tshank30.github.io/",
+    "geography": "worldwide",
+    "period": "2026-11-07 through 2026-12-04",
+    "safetyGuide": {
+      "clicks": 2,
+      "impressions": 396,
+      "averagePosition": 8.8
+    },
+    "iphoneCleanupGuide": {
+      "clicks": 0,
+      "impressions": 128,
+      "averagePosition": 9.9
+    },
+    "limitations": "Legacy-host property; no current-domain ranking or conversion inference."
+  },
+  "primarySources": [
+    "https://apps.apple.com/us/app/fast-cleaner-ai-photo-clean/id6446206167",
+    "https://play.google.com/store/apps/details?id=com.crocapps.fastphotocleaner",
+    "https://fastcleaner.in/privacy.html",
+    "https://support.apple.com/en-us/102260",
+    "https://support.apple.com/en-us/127765",
+    "https://support.google.com/photos/answer/6128843?hl=en",
+    "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "https://counterpointresearch.com/en/reports/memory-price-crisis-great-threat-to-affordability"
+  ],
+  "editorialReview": {
+    "result": "Passed after restoring direct photo-permission answer and moving two cloud-article workflows to earlier relevant sections.",
+    "rejectedAlternative": "Wholesale rewrite would discard useful native instructions without conversion or ranking evidence supporting it."
+  },
+  "deployment": "local only"
+}

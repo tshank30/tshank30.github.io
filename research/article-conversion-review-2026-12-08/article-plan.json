@@ -1,0 +1,270 @@
+{
+  "iphone-storage-full": {
+    "title": "iPhone Storage Full? Find Space to Recover",
+    "desc": "iPhone storage full? Find the largest category, then use Fast Cleaner to review unwanted photos and videos and make room for your next recording.",
+    "answer": [
+      "Can Fast Cleaner help when iPhone storage is full?",
+      "Yes, when unwanted photos and videos are using the space you need. Fast Cleaner groups duplicate and similar photos, screenshots, and large videos so you can review likely cleanup candidates together. Remove the files you no longer want, then check iPhone Storage and retry the recording or download that was blocked."
+    ],
+    "heading": "Turn a full photo library into space you can use",
+    "reason": "A storage bar tells you Photos is large, but leaves you to find the unwanted files yourself. Fast Cleaner gives that search a starting point: grouped lookalikes, screenshots, and large videos. Start with one category rather than scrolling through your entire camera roll.",
+    "steps": [
+      "Check Settings → General → iPhone Storage and note the available space.",
+      "Open Fast Cleaner and review unwanted large videos or duplicate and similar photos.",
+      "Keep the files you value, confirm removal of the extras, and recheck available space."
+    ],
+    "cta": "Make room for your next recording",
+    "next": "If Photos is the category blocking you, start a Fast Cleaner media review. You can work through one group at a time and see whether removing unwanted files gives your phone the space it needs.",
+    "platform": "ios"
+  },
+  "how-to-free-up-iphone-storage": {
+    "title": "How to Free Up iPhone Storage: 10 Methods",
+    "desc": "Free up iPhone storage with a practical cleanup plan. Use Fast Cleaner for duplicates, screenshots and videos, plus system tools for apps and downloads.",
+    "answer": [
+      "How can Fast Cleaner help free up iPhone storage?",
+      "Fast Cleaner brings duplicate and similar photos, screenshots, and large videos into a media-cleanup workflow. Use it to find files you no longer need and keep your preferred photos. On iPhone, video compression also lets you compare a smaller copy of a recording you want to keep. The other methods below cover apps, downloads, messages, and settings."
+    ],
+    "heading": "Start a photo cleanup you can work through in groups",
+    "reason": "Manually reviewing a busy camera roll means finding the clutter before you can remove it. Fast Cleaner groups likely duplicate and similar shots and surfaces other media categories. That makes the next decision more focused: which version do you want, and which extras can go?",
+    "steps": [
+      "Identify whether photos and videos are a major part of your storage usage.",
+      "Use Fast Cleaner to review duplicate groups, old screenshots, and unwanted recordings.",
+      "For a video you want to keep, compare an iPhone compressed export before deciding what to remove."
+    ],
+    "cta": "Put your photo-cleanup plan into practice",
+    "next": "Start with a category you recognize, such as screenshots or repeated photos. Fast Cleaner helps organize the review while you choose what deserves space in your library.",
+    "platform": "ios"
+  },
+  "delete-duplicate-photos-iphone": {
+    "title": "How to Find and Delete Duplicate Photos on iPhone",
+    "desc": "Find and delete duplicate photos on iPhone. Compare Apple Photos merging with Fast Cleaner’s duplicate and similar-photo review, then keep your best shots.",
+    "answer": [
+      "How do I remove duplicate photos with Fast Cleaner?",
+      "Open Fast Cleaner, let it analyze the photos you permit it to access, and review its duplicate and similar-photo groups. Compare the versions, keep the photos you prefer, and confirm removal of unwanted extras. Apple Photos also offers a built-in Merge action for the duplicates it identifies; the steps for that option are below."
+    ],
+    "heading": "Clean up repeated shots without hunting through your camera roll",
+    "reason": "The same picture saved twice and several shots of the same moment both add clutter, but need different decisions. Fast Cleaner offers duplicate and similar-photo review in one app, so you can work through extra copies and then compare the near-identical shots you meant to sort later.",
+    "steps": [
+      "Open a duplicate or similar-photo group in Fast Cleaner.",
+      "Compare expressions, readable text, framing, and details before choosing which versions to keep.",
+      "Review the selected extras and confirm removal, then move to the next group."
+    ],
+    "cta": "Keep the best shots. Clear the extra copies.",
+    "next": "Use Fast Cleaner to work through repeated photos in groups, then review screenshots or large videos if you want to continue your cleanup.",
+    "platform": "ios"
+  },
+  "duplicate-photos-not-showing-iphone": {
+    "title": "Duplicate Photos Not Showing on iPhone? What to Try",
+    "desc": "Duplicates missing on iPhone? Check Apple Photos detection and permissions, then use Fast Cleaner to review duplicate and similar shots in a separate workflow.",
+    "heading": "Review repeated-looking photos with Fast Cleaner",
+    "reason": "You may still have a crowded library even when Apple’s Duplicates collection is absent. Fast Cleaner provides its own duplicate and similar-photo review, giving you a separate way to compare the pictures you can see. It does not repair Apple’s detection process, and its results apply to the media you allow it to access.",
+    "steps": [
+      "Follow the Apple detection checks above to understand why its collection is missing.",
+      "Open Fast Cleaner and review duplicate and similar-photo groups within your permitted library.",
+      "Keep the versions you prefer and remove unwanted extras after checking the selection."
+    ],
+    "cta": "Have repeated shots you still want to sort?",
+    "next": "Try Fast Cleaner’s duplicate and similar-photo review for that task. You can organize your own cleanup without treating a missing Apple collection as proof that the library has no clutter.",
+    "platform": "ios"
+  },
+  "duplicate-vs-similar-photos": {
+    "title": "Duplicate vs. Similar Photos: What Should You Keep?",
+    "desc": "Learn which duplicate and similar photos to keep. Use Fast Cleaner’s grouped review to compare expressions, edits and details before removing unwanted extras.",
+    "answer": [
+      "How does Fast Cleaner help with duplicate and similar photos?",
+      "Fast Cleaner groups duplicate and similar photos so you can compare related pictures together. Keep the copies, expressions, edits, and details you want, then remove the extras you no longer need. The useful outcome is a library with fewer unwanted repetitions and more room for new photos."
+    ],
+    "heading": "Turn “I will sort these later” into a manageable photo review",
+    "reason": "A burst of holiday pictures or several saved edits can be hard to sort when they are scattered through a library. Fast Cleaner brings likely matches together. You can compare the photos as a group rather than repeatedly searching for the other version.",
+    "steps": [
+      "Start with a duplicate group to review extra copies.",
+      "Move to similar photos and compare faces, text, crops, and deliberate edits.",
+      "Keep the versions with something you value, then remove unwanted repetitions."
+    ],
+    "cta": "Choose your favorites from grouped photos",
+    "next": "Open Fast Cleaner to review duplicate and similar shots together. The grouping helps you find the decision; you choose which pictures deserve to stay.",
+    "platform": "both"
+  },
+  "iphone-storage-full-after-deleting-photos": {
+    "title": "iPhone Storage Still Full After Deleting Photos?",
+    "desc": "Storage still full after deleting photos? Check Recently Deleted and storage categories, then use Fast Cleaner to find unwanted media worth reviewing next.",
+    "answer": [
+      "What should I review if deleting photos did not free enough space?",
+      "Check Recently Deleted and the iPhone Storage breakdown first. If Photos is still large, Fast Cleaner helps you find unwanted large videos, duplicate and similar shots, and screenshots for a more focused cleanup. Reviewing a few large unwanted recordings may be more useful than deleting more small images."
+    ],
+    "heading": "Find the media your first cleanup missed",
+    "reason": "A photo count can hide the real storage problem: you may have removed small pictures while large recordings remain. Fast Cleaner brings large-video and repeated-photo review into the same app, helping you choose the next useful category rather than delete another random batch.",
+    "steps": [
+      "Check whether Photos is still one of the largest categories in iPhone Storage.",
+      "Review large videos and duplicate or similar-photo groups in Fast Cleaner.",
+      "Check recovery and sync behavior, confirm only unwanted removals, and compare the same storage screen again."
+    ],
+    "cta": "Make your next cleanup more focused",
+    "next": "If unwanted media still fills the device, review it with Fast Cleaner. Start with large recordings or repeated shots and check the space recovered after your cleanup.",
+    "platform": "ios"
+  },
+  "iphone-storage-vs-icloud-storage": {
+    "title": "iPhone Storage vs. iCloud: Which Space Is Full?",
+    "desc": "Understand iPhone storage versus iCloud storage. Identify your warning and see when Fast Cleaner’s photo cleanup helps recover space on the device.",
+    "heading": "Use Fast Cleaner when unwanted media is filling your iPhone",
+    "reason": "If the device-storage meter is full and Photos is a major category, buying more cloud capacity is not your only next step. Fast Cleaner helps you review duplicate and similar pictures, screenshots, and large videos already in your library. Removing unwanted media puts existing device space back into use.",
+    "steps": [
+      "Compare iPhone Storage with the separate iCloud usage meter.",
+      "If unwanted local photos and videos are the issue, review those categories in Fast Cleaner.",
+      "Check iCloud Photos sync before deletion, then verify the result in the device-storage meter."
+    ],
+    "cta": "A full iPhone photo library? Start with the clutter.",
+    "next": "Use Fast Cleaner to review the pictures and recordings you no longer want. For an iCloud-only warning, keep working through the account-storage checks above.",
+    "platform": "ios"
+  },
+  "google-photos-free-up-space-vs-delete": {
+    "title": "Google Photos Free Up Space vs. Delete: Which One?",
+    "desc": "Compare Google Photos Free up space with Delete. Learn where Fast Cleaner’s duplicate and similar-photo review fits before you manage backed-up device copies.",
+    "heading": "Review unwanted photos before you preserve the rest",
+    "reason": "Google Photos Free up space is designed to remove eligible backed-up device copies. Fast Cleaner addresses another decision: which photos and videos do you actually want in your library? Use its grouped review for duplicate and similar shots, screenshots, and unwanted recordings before continuing your storage plan.",
+    "steps": [
+      "Check important backups and photo-sync settings, then review unwanted local media in Fast Cleaner.",
+      "Verify the backup of the photos and videos you decide to keep.",
+      "Use Google Photos Free up space only when you want eligible backed-up device copies removed."
+    ],
+    "cta": "Keep the memories you want. Review the extras.",
+    "next": "Try Fast Cleaner for duplicate and similar-photo review on your device. Use Google Photos’ separate controls for backed-up device copies and cloud-account storage.",
+    "platform": "both"
+  },
+  "compress-videos-iphone": {
+    "title": "How to Compress Videos on iPhone with Fast Cleaner",
+    "desc": "Make an existing iPhone video smaller with Fast Cleaner. Export a copy, compare picture and sound, and decide what to keep before recovering storage.",
+    "answer": [
+      "How do I compress an existing iPhone video with Fast Cleaner?",
+      "Choose a recording in Fast Cleaner’s iPhone video-compression tools and create a smaller copy using the available settings. Compare its file size, picture, and sound with the original. Once the copy meets your needs and your important original is preserved as needed, decide which files to keep on the phone."
+    ],
+    "heading": "Keep the recording while reducing the size of a usable copy",
+    "reason": "Deleting is not the only option when a large video matters to you. Fast Cleaner’s iPhone compression tools let you create a smaller version for your intended use, such as sharing or everyday playback. Begin with one clip so you can compare the tradeoff before processing more.",
+    "steps": [
+      "Choose an existing video and keep the original while you test.",
+      "Create a compressed copy in Fast Cleaner using the options available in your app version.",
+      "Compare playback and size, then decide whether to keep, archive, or remove the original."
+    ],
+    "cta": "Try a smaller copy of your own video",
+    "next": "Start with one clip in Fast Cleaner for iPhone. Compare the output with the original, then use the settings that suit the way you intend to watch or share it.",
+    "platform": "ios"
+  },
+  "find-large-videos-phone-storage": {
+    "title": "Find Large Videos Taking Up Phone Storage",
+    "desc": "Find large videos on iPhone or Android with Fast Cleaner. Review unwanted recordings first, then choose whether to delete, archive or compress an iPhone copy.",
+    "answer": [
+      "How can Fast Cleaner help find large videos?",
+      "Fast Cleaner surfaces large videos for review on iPhone and Android, giving you a focused starting point when recordings are filling your device. Open the candidates, check what they contain, and remove unwanted recordings. On iPhone, you can also compare a compressed copy of a video you want to keep."
+    ],
+    "heading": "Start with the recordings taking up valuable space",
+    "reason": "Scrolling through a whole camera roll can bury the recordings worth reviewing. Fast Cleaner helps surface large videos so you can focus on those candidates, from forgotten screen recordings to unwanted takes. You decide whether a file is expendable before removing it.",
+    "steps": [
+      "Open Fast Cleaner and review the large videos it identifies.",
+      "Play a candidate and decide whether to keep it, archive it, or remove it.",
+      "For a video you want to keep, consider compression on iPhone; check device storage after your chosen cleanup."
+    ],
+    "cta": "Find your next large-video cleanup candidate",
+    "next": "Use Fast Cleaner to review large recordings on Android or iPhone. Start with a file you recognize and no longer need, then check the space available for your next recording.",
+    "platform": "both"
+  },
+  "video-compression-quality-comparison": {
+    "title": "Does Video Compression Reduce Quality? Compare It",
+    "desc": "Compare video quality before and after compression. Try a Fast Cleaner iPhone export, check detail, motion and sound, and choose a useful smaller copy.",
+    "answer": [
+      "How can I try Fast Cleaner compression without guessing about quality?",
+      "On iPhone, create a compressed copy of one recording in Fast Cleaner while retaining the original. Compare the same scenes, audio, duration, and file sizes. This lets you judge the smaller copy against your own needs before deciding whether to compress more videos or remove any originals."
+    ],
+    "heading": "Test compression on a video that matters to your use",
+    "reason": "You do not need to guess whether a smaller file will look good enough. Fast Cleaner’s iPhone compression tools give you an export to compare, and the worksheet below tells you what to check. A short sample of your usual footage is a useful place to begin.",
+    "steps": [
+      "Keep a source copy and choose a clip with the motion, faces, or text you care about.",
+      "Create an export in Fast Cleaner for iPhone and record its settings and size.",
+      "Compare picture, sound, and playback in the destination app before choosing what to keep."
+    ],
+    "cta": "Make the comparison with your own footage",
+    "next": "Create one smaller copy in Fast Cleaner for iPhone. Use the checks above to decide whether it suits a message, a presentation, or everyday playback.",
+    "platform": "ios"
+  },
+  "can-photo-cleaner-see-private-photos": {
+    "title": "Can a Photo Cleaner See Your Private Photos?",
+    "desc": "Learn what photo permissions allow and how Fast Cleaner analyzes media on-device. Start a cleanup with the access you choose and review files before removal.",
+    "answer": [
+      "Can Fast Cleaner see the photos I consider private?",
+      "Yes, if those photos are included in the access you grant. Fast Cleaner reads permitted media to find cleanup candidates. According to our privacy policy, that analysis runs on your device, and photos, videos, and cleanup analysis are not sent to us or Firebase Analytics. You can use its grouped review without uploading media for analysis; limited analytics are disclosed separately."
+    ],
+    "heading": "Try a cleanup with photo access you understand",
+    "reason": "You want less clutter without creating an extra media upload just to find it. Fast Cleaner’s published approach is on-device analysis, so you can review duplicate and similar photos locally. The permission controls how much of your library the app can inspect; its policy separately explains analytics.",
+    "steps": [
+      "Read the Fast Cleaner privacy policy and choose the photo access you are comfortable granting.",
+      "Open a duplicate or similar-photo group within the media available to the app.",
+      "Compare the suggestions and keep the photos you want before confirming any removal."
+    ],
+    "cta": "Clean up your library with a clear view of access",
+    "next": "Try Fast Cleaner’s on-device media review after choosing your photo permission. Start with one group and decide which extra copies you no longer need.",
+    "platform": "both"
+  },
+  "ai-privacy-on-device-photo-cleaner": {
+    "title": "Does an AI Photo Cleaner Upload Your Photos?",
+    "desc": "Clean up without uploading media for analysis. See how Fast Cleaner’s on-device photo review works and how photo permissions and analytics differ.",
+    "heading": "Get a cleaner library without an extra media upload for analysis",
+    "reason": "Finding duplicate and similar photos should not require you to send your library to another service. Fast Cleaner’s privacy policy describes local media analysis, with analytics disclosed separately. Its grouping gives you a way to review unwanted pictures while keeping the analysis on your phone.",
+    "steps": [
+      "Review the policy and grant the photo access needed for the library you want to inspect.",
+      "Use Fast Cleaner to compare duplicate and similar-photo suggestions locally.",
+      "Keep your preferred photos and remove unwanted extras after checking your backup and sync settings."
+    ],
+    "cta": "Put on-device cleanup to work on your library",
+    "next": "Start a duplicate or similar-photo review in Fast Cleaner. According to our policy, your media stays on-device for analysis; you remain in control of which files to remove.",
+    "platform": "both"
+  },
+  "are-photo-cleaner-apps-safe": {
+    "title": "Are Photo Cleaner Apps Safe? 5 Checks Before Use",
+    "desc": "Check cleaner-app permissions, privacy, deletion controls and pricing. See how Fast Cleaner fits, then start with a small photo group you can review.",
+    "heading": "Try Fast Cleaner with a review you can control",
+    "reason": "A useful cleaner helps you find clutter and lets you choose what stays. Fast Cleaner groups duplicate and similar photos and surfaces other media for review. Its published policy explains on-device media analysis and separate limited analytics, so you have specific practices to assess alongside the five checks below.",
+    "steps": [
+      "Read the policy, review store pricing, and choose the photo permission you want to grant.",
+      "Start with one duplicate or similar-photo group in Fast Cleaner.",
+      "Inspect the selected files, preserve important copies, and confirm only the removals you want."
+    ],
+    "cta": "Start with one photo group you can check",
+    "next": "If Fast Cleaner’s permissions, policy, and current purchase terms fit your needs, try its grouped photo review. Begin with a small set so you understand the workflow before a larger cleanup.",
+    "platform": "both"
+  },
+  "should-i-buy-a-new-phone": {
+    "title": "Should I Buy a New Phone or Clean Up This One?",
+    "desc": "Should you buy a new phone? If storage is the problem, try Fast Cleaner’s media review first, then compare repair, software support and replacement needs.",
+    "answer": [
+      "Should I try Fast Cleaner before buying a new phone?",
+      "If storage warnings are the main reason you want to replace an otherwise useful phone, try Fast Cleaner’s media cleanup first. Review duplicate and similar photos, screenshots, and unwanted large videos, then retry the task that failed. Enough recovered space may let you keep using the device while saving the upgrade decision for a hardware or support need."
+    ],
+    "heading": "Give a storage-driven upgrade a practical test first",
+    "reason": "A phone that cannot save another video can feel ready for replacement even when its camera and apps still work well. Fast Cleaner helps you find media you no longer want, so you can test whether cleanup resolves that immediate frustration before comparing another device.",
+    "steps": [
+      "Write down the task a storage warning prevented you from completing.",
+      "Review unwanted duplicate photos, screenshots, and large videos in Fast Cleaner.",
+      "Check available storage and retry that task before deciding whether you still need a replacement."
+    ],
+    "cta": "Try the cleanup before the shopping cart",
+    "next": "Use Fast Cleaner to review the media filling your phone. If clearing unwanted files gets you recording and downloading again, you have a concrete reason to reconsider a storage-driven upgrade.",
+    "platform": "both"
+  },
+  "rising-phone-cloud-storage-costs": {
+    "title": "Rising Phone Prices and Cloud Bills: Where Cleanup Helps",
+    "desc": "Get more use from existing storage before spending more. See how Fast Cleaner helps review unwanted media and when cleanup affects phone or cloud costs.",
+    "answer": [
+      "How can Fast Cleaner help me get more value from existing storage?",
+      "Fast Cleaner groups duplicate and similar photos, screenshots, and large videos so you can remove media you no longer need. Recovering enough device space can help postpone a storage-driven phone purchase. For cloud costs, review account usage separately and change a plan only if the files and backups you keep fit the lower capacity."
+    ],
+    "heading": "Stop carrying unwanted media into every storage purchase",
+    "reason": "Another phone or a bigger plan gives extra copies and forgotten recordings more room too. Fast Cleaner helps you review that media before you decide what capacity you need. The immediate benefit is recovered device space; whether that changes spending depends on the purchase or subscription you actually reconsider.",
+    "steps": [
+      "Review duplicate and similar shots, old screenshots, and unwanted recordings in Fast Cleaner.",
+      "Measure available device space after removing files you no longer need.",
+      "Reassess a phone purchase or cloud plan against the content you really need to keep."
+    ],
+    "cta": "Review the clutter before paying for more room",
+    "next": "Start with Fast Cleaner’s grouped media review. Keep the memories you value, remove unwanted extras, and use your actual storage figures to guide the next spending decision.",
+    "platform": "both"
+  }
+}
