@@ -1,6 +1,6 @@
 # Publication brief: Apple Photos vs Fast Cleaner: Duplicate Photo Review
 
-- Planned update: **January 7, 2027, 10:00 IST (Asia/Kolkata)**.
+- Planned update: **January 19, 2027, 10:00 IST (Asia/Kolkata)**.
 - Branch: `articles/2027-01-07-delete-duplicate-photos-iphone`.
 - Target: `main`.
 - Platform: iPhone.
