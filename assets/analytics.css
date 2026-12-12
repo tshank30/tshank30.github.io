@@ -1,8 +1,20 @@
-#analytics-choice{position:fixed;bottom:16px;left:16px;right:16px;z-index:1000;box-sizing:border-box;max-width:720px;margin:auto;padding:20px;border:1px solid #dcd5eb;border-radius:16px;background:#fff;color:#172033;box-shadow:0 8px 40px #17203326;font:16px/1.5 system-ui,sans-serif}
-#analytics-choice[hidden]{display:none}
-#analytics-choice p{margin:0 0 12px}
-#analytics-choice a{color:#6923c5;text-decoration:underline}
-#analytics-choice div{display:flex;gap:12px;flex-wrap:wrap}
-#analytics-choice button{padding:10px 16px;border:1px solid #6923c5;border-radius:8px;background:#fff;color:#6923c5;font:inherit;cursor:pointer}
-#analytics-choice button:focus-visible,.analytics-settings:focus-visible{outline:3px solid #9860dd;outline-offset:3px}
-.analytics-settings{border:0;background:transparent;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+#analytics-choice{position:fixed;bottom:max(20px,env(safe-area-inset-bottom));left:20px;right:auto;z-index:1000;box-sizing:border-box;width:390px;max-width:calc(100vw - 40px);max-height:calc(100dvh - 40px);overflow-y:auto;margin:0;padding:22px;border:1px solid #e4d8ed;border-radius:22px;background:linear-gradient(135deg,#fff 55%,#f7f0fd);color:#2c203e;box-shadow:0 12px 45px #39234d1f,0 2px 8px #39234d07;font:13px/1.65 Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-align:left}
+#analytics-choice[hidden]{display:none!important}
+#analytics-choice *{box-sizing:border-box}
+#analytics-choice .analytics-heading{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+#analytics-choice .analytics-mark{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#f0e6fc,#e5edf5);color:#7c45bd}
+#analytics-choice .analytics-mark svg{display:block;width:19px;height:19px}
+#analytics-choice .analytics-kicker{display:block;color:#897598;font-size:9px;letter-spacing:.3px;font-weight:500;line-height:1.5;margin-bottom:4px}
+#analytics-choice h2{font-size:14px;font-weight:650;line-height:1.4;letter-spacing:-.25px;margin:0;color:#342340}
+#analytics-choice p{font-size:12px;line-height:1.8;color:#766a80;margin:0 0 18px}
+#analytics-choice .analytics-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#analytics-choice button{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-width:0;min-height:44px;padding:10px 12px;border:1px solid #ded0eb;border-radius:11px;background:#fff;color:#746083;font:600 12px/1.5 Inter,ui-sans-serif,system-ui,sans-serif;cursor:pointer;transition:background .2s,box-shadow .2s}
+#analytics-choice button[data-choice=accepted]{background:linear-gradient(115deg,#733bd0,#9452d7);border-color:transparent;color:white;box-shadow:0 4px 12px #7139d11a}
+#analytics-choice button[data-choice=accepted]:hover{background:linear-gradient(115deg,#6630bd,#8242c5);box-shadow:0 6px 16px #7139d12b}
+#analytics-choice button[data-choice=declined]:hover{background:#f5edf9;color:#56376e}
+#analytics-choice .analytics-footnote{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:15px;padding-top:13px;border-top:1px solid #eee6f3;color:#95869f;font-size:9px;line-height:1.7}
+#analytics-choice a{color:#77518f;text-decoration:underline;text-underline-offset:3px;font-size:10px;white-space:nowrap}
+#analytics-choice button:focus-visible,#analytics-choice a:focus-visible,.analytics-settings:focus-visible{outline:3px solid #9860dd;outline-offset:3px}
+.analytics-settings{border:0;background:transparent;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:0}
+@media(max-width:480px){#analytics-choice{left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));width:calc(100vw - 24px);max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);padding:18px;border-radius:19px}#analytics-choice .analytics-heading{gap:10px}#analytics-choice h2{font-size:13px}#analytics-choice .analytics-kicker{font-size:8px}#analytics-choice .analytics-footnote{gap:6px;font-size:9px}}
+@media(prefers-reduced-motion:reduce){#analytics-choice button{transition:none}}

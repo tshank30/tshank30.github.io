@@ -71,12 +71,13 @@
   function init() {
     var css = document.createElement('link');
     css.rel = 'stylesheet';
-    css.href = new URL('assets/analytics.css', scriptURL).href;
+    css.href = new URL('assets/analytics.css?v=20261213-consent', scriptURL).href;
     document.head.appendChild(css);
     panel = document.createElement('aside');
     panel.id = 'analytics-choice';
-    panel.setAttribute('aria-label', 'Website analytics preferences');
-    panel.innerHTML = '<p>Help us improve Fast Cleaner’s website? Optional Google Analytics measures page visits and app-store clicks. <a href="' + new URL('privacy.html#website-analytics', scriptURL).href + '">Privacy details</a></p><div><button type="button" data-choice="accepted">Allow analytics</button><button type="button" data-choice="declined">No thanks</button></div>';
+    panel.setAttribute('aria-labelledby', 'analytics-choice-title');
+    panel.setAttribute('aria-describedby', 'analytics-choice-description');
+    panel.innerHTML = '<div class="analytics-heading"><span class="analytics-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v5c0 5 8 10 8 10s8-5 8-10V6l-8-3Z"/><path d="m8.5 11.5 2.5 2.5 4.5-5"/></svg></span><div><span class="analytics-kicker">A little feedback goes a long way</span><h2 id="analytics-choice-title">Help us make this website better.</h2></div></div><p id="analytics-choice-description">Allow optional Google Analytics to measure page visits and app-store clicks. It does not access your photos or files.</p><div class="analytics-actions"><button type="button" data-choice="accepted">Allow analytics <span aria-hidden="true">↗</span></button><button type="button" data-choice="declined">No thanks</button></div><div class="analytics-footnote"><span>You can change your choice anytime.</span><a href="' + new URL('privacy.html#website-analytics', scriptURL).href + '">Privacy details</a></div>';
     panel.hidden = choice() !== null;
     panel.addEventListener('click', function (event) {
       var button = event.target.closest('button[data-choice]');

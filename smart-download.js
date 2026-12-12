@@ -1,7 +1,7 @@
 (function () {
   // All public content pages share this script, including scheduled articles.
   var analytics = document.createElement("script");
-  analytics.src = new URL("analytics.js", document.currentScript.src).href;
+  analytics.src = new URL("analytics.js?v=20261213-consent", document.currentScript.src).href;
   analytics.async = true;
   document.head.appendChild(analytics);
 
