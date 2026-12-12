@@ -1,0 +1,8 @@
+#analytics-choice{position:fixed;bottom:16px;left:16px;right:16px;z-index:1000;box-sizing:border-box;max-width:720px;margin:auto;padding:20px;border:1px solid #dcd5eb;border-radius:16px;background:#fff;color:#172033;box-shadow:0 8px 40px #17203326;font:16px/1.5 system-ui,sans-serif}
+#analytics-choice[hidden]{display:none}
+#analytics-choice p{margin:0 0 12px}
+#analytics-choice a{color:#6923c5;text-decoration:underline}
+#analytics-choice div{display:flex;gap:12px;flex-wrap:wrap}
+#analytics-choice button{padding:10px 16px;border:1px solid #6923c5;border-radius:8px;background:#fff;color:#6923c5;font:inherit;cursor:pointer}
+#analytics-choice button:focus-visible,.analytics-settings:focus-visible{outline:3px solid #9860dd;outline-offset:3px}
+.analytics-settings{border:0;background:transparent;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0}
