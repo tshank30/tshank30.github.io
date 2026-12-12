@@ -1,4 +1,5 @@
 # Editorial publishing calendar: November–December 2026
+**Priority update (December 12, 2026):** the remaining Android article (PR #25) now releases December 26 after the four cloud-storage articles. See the [revised full calendar](editorial-calendar-2026-12-2027-01.md). Published history below is retained.
 
 Ten independently reviewable articles, about three days apart. All times are 10:00 IST (Asia/Kolkata). The cadence provides time for review, promotion, and observation; it does not make indexing automatic or guarantee rankings.
 
@@ -15,7 +16,7 @@ These are planned publication dates in unmerged PRs, not an automated publishing
 | 2026-12-05 | [Does Compressing a Video Reduce Quality? How to Compare Before and After](https://github.com/tshank30/tshank30.github.io/pull/22) | `articles/2026-12-05-video-compression-quality-comparison` |
 | 2026-12-08 | [Can a Photo Cleaner See Your Private Photos?](https://github.com/tshank30/tshank30.github.io/pull/23) | `articles/2026-12-08-can-photo-cleaner-see-private-photos` |
 | 2026-12-11 | [Does On-Device AI Remove Photo Location Metadata?](https://github.com/tshank30/tshank30.github.io/pull/24) | `articles/2026-12-11-on-device-ai-photo-location-metadata` |
-| 2026-12-14 | [How to Free Up Android Storage Without Deleting Important Photos](https://github.com/tshank30/tshank30.github.io/pull/25) | `articles/2026-12-14-free-up-android-storage-without-deleting-photos` |
+| 2026-12-26 | [How to Free Up Android Storage Without Deleting Important Photos](https://github.com/tshank30/tshank30.github.io/pull/25) | `articles/2026-12-14-free-up-android-storage-without-deleting-photos` |
 
 ## Why this order
 

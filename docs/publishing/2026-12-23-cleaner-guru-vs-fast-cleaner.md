@@ -1,6 +1,6 @@
 # Publication brief: Cleaner Guru vs Fast Cleaner: Cost, Privacy, and Cleanup
 
-- Planned publication: **December 23, 2026, 10:00 IST (Asia/Kolkata)**.
+- Planned publication: **January 4, 2027, 10:00 IST (Asia/Kolkata)**.
 - Branch: `articles/2026-12-23-cleaner-guru-vs-fast-cleaner`.
 - Target: `main`.
 - Platform: iPhone.
