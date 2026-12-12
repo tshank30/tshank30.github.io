@@ -1,6 +1,6 @@
 # Publication brief: Cleanup App Review: Pricing, Privacy, and When Fast Cleaner Is an Alternative
 
-- Planned publication: **December 17, 2026, 10:00 IST (Asia/Kolkata)**.
+- Planned publication: **December 29, 2026, 10:00 IST (Asia/Kolkata)**.
 - Branch: `articles/2026-12-17-cleanup-app-review`.
 - Target: `main`.
 - Platform: iPhone.
