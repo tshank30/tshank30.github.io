@@ -1,6 +1,6 @@
 # Publication brief: Files by Google vs Fast Cleaner for Android
 
-- Planned publication: **January 1, 2027, 10:00 IST (Asia/Kolkata)**.
+- Planned publication: **January 13, 2027, 10:00 IST (Asia/Kolkata)**.
 - Branch: `articles/2027-01-01-files-by-google-vs-fast-cleaner`.
 - Target: `main`.
 - Platform: Android.
