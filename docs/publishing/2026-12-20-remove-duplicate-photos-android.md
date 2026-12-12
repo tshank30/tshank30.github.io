@@ -1,6 +1,6 @@
 # Publication brief: How to Remove Duplicate Photos on Android
 
-- Planned publication: **December 20, 2026, 10:00 IST (Asia/Kolkata)**.
+- Planned publication: **January 1, 2027, 10:00 IST (Asia/Kolkata)**.
 - Branch: `articles/2026-12-20-remove-duplicate-photos-android`.
 - Target: `main`.
 - Platform: Android.
