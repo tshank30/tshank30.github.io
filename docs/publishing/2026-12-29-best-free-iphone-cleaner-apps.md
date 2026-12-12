@@ -1,6 +1,6 @@
 # Publication brief: Free iPhone Cleaner Apps: What Can You Clean?
 
-- Planned publication: **December 29, 2026, 10:00 IST (Asia/Kolkata)**.
+- Planned publication: **January 10, 2027, 10:00 IST (Asia/Kolkata)**.
 - Branch: `articles/2026-12-29-best-free-iphone-cleaner-apps`.
 - Target: `main`.
 - Platform: iPhone.
