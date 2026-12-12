@@ -1,6 +1,6 @@
 # Publication brief: Free Android Cleaner Apps: Choose the Right Cleanup
 
-- Planned publication: **December 26, 2026, 10:00 IST (Asia/Kolkata)**.
+- Planned publication: **January 7, 2027, 10:00 IST (Asia/Kolkata)**.
 - Branch: `articles/2026-12-26-best-free-android-cleaner-apps`.
 - Target: `main`.
 - Platform: Android.
