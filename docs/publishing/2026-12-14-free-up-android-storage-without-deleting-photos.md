@@ -1,6 +1,6 @@
 # Publication brief: How to Free Up Android Storage Without Deleting Important Photos
 
-- Planned publication: **December 14, 2026, 10:00 IST (Asia/Kolkata)**.
+- Planned publication: **December 26, 2026, 10:00 IST (Asia/Kolkata)**.
 - Branch: `articles/2026-12-14-free-up-android-storage-without-deleting-photos`.
 - Target: `main`.
 - Pull request: https://github.com/tshank30/tshank30.github.io/pull/25
