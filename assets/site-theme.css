@@ -83,3 +83,12 @@
 @media(max-width:480px){.site-unified .site-header{padding:10px 16px;gap:8px}.site-unified .site-header .brand{font-size:14px;gap:8px}.site-unified .site-header .brand img{width:28px;height:28px}.site-unified .header-download{font-size:11px;padding:8px 12px;gap:6px}.site-unified .footer-grid{gap:28px 15px}.site-unified .footer-brand{grid-column:1 / -1}.site-unified .footer-bottom{align-items:flex-start;flex-direction:column}.site-article .article-header h1{font-size:31px}.site-article .article-content p{font-size:16px}.site-unified .blog-download-card{padding:26px 22px}.site-feature .landing-hero h1{font-size:32px}}
 @media(max-width:360px){.site-unified .site-header{padding-inline:12px;gap:6px}.site-unified .header-download svg{display:none}.site-unified .header-download{padding-inline:10px}}
 @media(prefers-reduced-motion:reduce){.site-unified *,.site-unified *:before,.site-unified *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Social profiles shared by the homepage and all site footers. */
+.site-footer .footer-connect{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:28px;color:var(--muted);font-size:12px}
+.site-footer .footer-socials{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.site-footer .footer-socials a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:0 0 44px;border:1px solid #ddcfe9;border-radius:13px;background:#ffffff80;color:#705086;transition:background .2s,color .2s,transform .2s}
+.site-footer .footer-socials a:hover{background:#fff;color:#733ad2;transform:translateY(-2px)}
+.site-footer .footer-socials a:focus-visible{outline:3px solid #955bd6;outline-offset:3px}
+.site-footer .footer-socials svg{display:block;width:18px;height:18px;fill:currentColor}
+@media(prefers-reduced-motion:reduce){.site-footer .footer-socials a{transition:none}.site-footer .footer-socials a:hover{transform:none}}

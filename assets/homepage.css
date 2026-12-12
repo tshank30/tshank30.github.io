@@ -181,3 +181,12 @@ h1{font-size:clamp(30px,8.5vw,39px)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
 }
 
+
+/* Social profiles shared by the homepage and all site footers. */
+.site-footer .footer-connect{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:28px;color:var(--muted);font-size:12px}
+.site-footer .footer-socials{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.site-footer .footer-socials a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:0 0 44px;border:1px solid #ddcfe9;border-radius:13px;background:#ffffff80;color:#705086;transition:background .2s,color .2s,transform .2s}
+.site-footer .footer-socials a:hover{background:#fff;color:#733ad2;transform:translateY(-2px)}
+.site-footer .footer-socials a:focus-visible{outline:3px solid #955bd6;outline-offset:3px}
+.site-footer .footer-socials svg{display:block;width:18px;height:18px;fill:currentColor}
+@media(prefers-reduced-motion:reduce){.site-footer .footer-socials a{transition:none}.site-footer .footer-socials a:hover{transform:none}}
