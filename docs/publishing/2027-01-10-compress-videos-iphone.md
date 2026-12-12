@@ -1,6 +1,6 @@
 # Publication brief: iPhone Video Compressor Apps and Quality Checks
 
-- Planned update: **January 10, 2027, 10:00 IST (Asia/Kolkata)**.
+- Planned update: **January 22, 2027, 10:00 IST (Asia/Kolkata)**.
 - Branch: `articles/2027-01-10-compress-videos-iphone`.
 - Target: `main`.
 - Platform: iPhone.
