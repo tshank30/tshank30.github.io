@@ -1,6 +1,6 @@
 # Publication brief: Cleaner Guru Alternatives: Free and Lifetime Options
 
-- Planned publication: **January 4, 2027, 10:00 IST (Asia/Kolkata)**.
+- Planned publication: **January 16, 2027, 10:00 IST (Asia/Kolkata)**.
 - Branch: `articles/2027-01-04-cleaner-guru-alternatives`.
 - Target: `main`.
 - Platform: iPhone.
