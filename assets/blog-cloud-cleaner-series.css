@@ -1,0 +1,38 @@
+/* Cloud-storage buying guides: readable comparisons and clear source notes. */
+.article-content ul,.article-content ol{color:#334155;font-size:16px;line-height:1.85;padding-left:24px}
+.article-content li+li{margin-top:10px}
+.article-content h3{font-size:22px;line-height:1.4;margin:28px 0 14px}
+.cloud-table-wrap{overflow-x:auto;max-width:100%;margin:28px 0;border:1px solid #e5dcef;border-radius:16px;background:#fff}
+.cloud-table-wrap table{width:100%;min-width:600px;border-collapse:collapse;text-align:left;font-size:14px;line-height:1.7}
+.cloud-table-wrap caption{text-align:left;padding:18px 20px;font-weight:700;color:#462362;background:#f7f2fe}
+.cloud-table-wrap th,.cloud-table-wrap td{padding:16px;border-bottom:1px solid #ede7f4;vertical-align:top;min-width:145px}
+.cloud-table-wrap thead th{background:#fcfaff;font-weight:700}
+.cloud-table-wrap tbody th{font-weight:600;color:#332247}
+.cloud-table-wrap tr:last-child th,.cloud-table-wrap tr:last-child td{border-bottom:0}
+.cloud-table-wrap a,.cloud-series-links a,.cloud-sources a{color:#6422bd;text-decoration:underline;text-underline-offset:3px}
+.cloud-table-wrap:focus-visible{outline:3px solid #9b5de5;outline-offset:3px}
+.article-content .cloud-inline-action{padding:18px 22px;border-left:3px solid #752de0;border-radius:0 10px 10px 0;background:#faf7ff;font-size:16px;font-weight:700}
+.cloud-product-preview{max-width:260px;margin:28px auto 36px;text-align:center}
+.cloud-product-preview img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid #e5dcef}
+.cloud-series-links{padding:8px 0 20px;border-bottom:1px solid #e5dcef}
+.article-content .cloud-sources h2{font-size:22px}
+.article-content .cloud-sources p,.article-content .cloud-sources li{font-size:13px;line-height:1.8}
+.article-content .cloud-sources{margin-top:32px}
+.article-content h2[id]{scroll-margin-top:100px}
+.reader-faq{display:grid;gap:12px}
+.reader-faq details{border:1px solid #e5dcef;border-radius:14px;background:#fff;overflow:hidden}
+.reader-faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 20px;cursor:pointer;list-style:none;font-size:16px;font-weight:600;line-height:1.5;color:#26143d}
+.reader-faq summary::-webkit-details-marker{display:none}
+.reader-faq summary::after{content:"+";flex-shrink:0;color:#752de0;font-size:22px;font-weight:400}
+.reader-faq details[open] summary::after{content:"−"}
+.reader-faq details>div{padding:0 20px 20px}
+.article-content .reader-faq p{font-size:16px;line-height:1.8;margin:0}
+.cloud-mobile-toc{display:none}
+@media(max-width:760px){
+  .article-sidebar{display:none}
+  .cloud-mobile-toc{display:block;margin:0 0 24px;border:1px solid #e5dcef;border-radius:12px;background:#fff}
+  .cloud-mobile-toc summary{padding:16px 18px;font-weight:600;color:#462362;cursor:pointer}
+  .cloud-mobile-toc nav{padding:0 18px 16px;display:grid;gap:12px}
+  .cloud-mobile-toc a{font-size:14px;line-height:1.5;color:#6422bd}
+}
+@media(max-width:600px){.cloud-table-wrap th,.cloud-table-wrap td{padding:12px}.cloud-table-wrap caption{padding:16px}.article-content .cloud-inline-action{padding:16px 18px}}
