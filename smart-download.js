@@ -1,4 +1,15 @@
 (function () {
+  // All public content pages share this script, including scheduled articles.
+  var analytics = document.createElement("script");
+  analytics.src = new URL("analytics.js?v=20261213-consent", document.currentScript.src).href;
+  analytics.async = true;
+  document.head.appendChild(analytics);
+
+  var shell = document.createElement("script");
+  shell.src = new URL("assets/site-shell.js", document.currentScript.src).href;
+  shell.async = true;
+  document.head.appendChild(shell);
+
   var APPLE_URL = "https://apps.apple.com/app/fast-cleaner-ai-photo-clean/id6446206167";
   var GOOGLE_URL = "https://play.google.com/store/apps/details?id=com.crocapps.fastphotocleaner";
 
