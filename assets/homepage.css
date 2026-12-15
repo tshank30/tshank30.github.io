@@ -190,3 +190,19 @@ h1{font-size:clamp(30px,8.5vw,39px)}
 .site-footer .footer-socials a:focus-visible{outline:3px solid #955bd6;outline-offset:3px}
 .site-footer .footer-socials svg{display:block;width:16px;height:16px;fill:currentColor}
 @media(prefers-reduced-motion:reduce){.site-footer .footer-socials a{transition:none}.site-footer .footer-socials a:hover{transform:none}}
+
+.follow-section{border-top:1px solid var(--line);padding:clamp(36px,5vw,72px) 0;text-align:center}
+.follow-section h2{margin:0;font-size:clamp(29px,2.7vw,40px);font-weight:650;letter-spacing:-1.2px;line-height:1.2}
+.follow-section p{margin:10px 0 24px;color:#655576}
+.follow-links{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:720px;margin:auto}
+.follow-links a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;background:white;border:1px solid var(--line);border-radius:16px;font-size:16px;font-weight:600}
+.follow-links svg{width:22px;height:22px}
+.follow-youtube svg{color:#f00}
+.follow-instagram svg{color:#c13584}
+.follow-facebook svg{color:#0866ff}
+.follow-x svg{color:#111}
+.follow-links a:is(:hover,:focus-visible){border-color:var(--purple);box-shadow:0 4px 14px #7843cb18}
+@media(max-width:700px){
+  .follow-links{grid-template-columns:repeat(2,1fr);max-width:380px;gap:10px}
+  .follow-links a{font-size:14px;gap:7px;min-height:50px}
+}
