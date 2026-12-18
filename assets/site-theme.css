@@ -92,3 +92,39 @@
 .site-footer .footer-socials a:focus-visible{outline:3px solid #955bd6;outline-offset:3px}
 .site-footer .footer-socials svg{display:block;width:16px;height:16px;fill:currentColor}
 @media(prefers-reduced-motion:reduce){.site-footer .footer-socials a{transition:none}.site-footer .footer-socials a:hover{transform:none}}
+
+/* Keep download labels legible against the guide's purple closing panel. */
+.site-feature .final-cta {
+  background: linear-gradient(135deg, #602ab9, #7938bd);
+}
+.site-feature .final-cta h2 {
+  color: #fff;
+  line-height: 1.2;
+}
+.site-feature .final-cta .container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+.site-feature .final-cta :is(h2, p) {
+  flex-basis: 100%;
+  margin: 0;
+}
+.site-feature .final-cta .aeo-downloads {
+  justify-content: center;
+  margin: 0;
+}
+.site-feature .final-cta .btn {
+  background: #fff;
+  color: #56229c;
+}
+.site-feature .final-cta .btn:focus-visible {
+  outline-color: #fff;
+}
+@media (max-width: 760px) {
+  .site-about .section [style*="grid-template-columns"] {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 18px !important;
+  }
+}
