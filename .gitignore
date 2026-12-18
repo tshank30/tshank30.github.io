@@ -1,3 +1,30 @@
 .idea/
 .DS_Store
 SKILL.md
+
+.local-mcp/
+
+.codex/config.toml
+
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+client_secret*.json
+service-account*.json
+*-token.json
+/docs/google-search-console-mcp-setup.txt
+
+# Local previews, research outputs and private analytics exports
+/blog/*-preview.html
+/research/
+/fast-cleaner-analytics/
+/analytics-exports/
+Apple Ads *.csv
+Fast-Cleaner-*.csv
+
+# Local images used only by the duplicate-photo preview
+/assets/article-screenshots/fast-cleaner-duplicate-photos-sample.png
+/assets/article-screenshots/fast-cleaner-similar-photos-sample.png
