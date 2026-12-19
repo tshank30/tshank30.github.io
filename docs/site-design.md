@@ -1,13 +1,7 @@
-# Shared website design
+# Website layout
 
-The homepage is the visual reference: soft lilac and mint gradients, plum text, rounded controls, a transparent sticky header, and a four-column gradient footer. It keeps its own hero composition and motion stylesheet.
+The December 20 rollback restores the December 11 homepage and the original navigation and article styling from Git commit `09b78d7`. The deployed redesign is preserved on `archive/redesign-2026-12-19` at `521a4aa`. To restore that UI later, revert the rollback commit and check for intervening content changes.
 
-`assets/site-theme.css` brings that identity to the other published pages without replacing their article, feature, or interactive layouts. Each page has `site-unified` plus a page-type class: `site-article`, `site-feature`, `site-blog`, `site-about`, `site-legal`, `site-download`, `site-how`, or `site-products`.
+Use the current `blog.html` and a published article as templates. Keep the static header and footer, the responsive navigation and the versioned references to `style.css` and `smart-download.js`. Nested pages use the parent directory for shared files. The mobile download button routes to the appropriate store. Desktop visitors can choose a store at `download.html`.
 
-Published HTML includes the shared navigation/footer and a final stylesheet link in the head. Relative links must resolve from root and nested blog pages. The mobile navigation is a labeled checkbox and remains usable without JavaScript. Standard destinations are homepage features, How It Works, Blog, homepage FAQ, and Other Products.
-
-`smart-download.js` also loads `assets/site-shell.js`. This upgrades legacy scheduled templates at runtime: it adds the page-type class and stylesheet, replaces old site navigation/footer, and preserves an existing analytics-preferences button. The homepage is excluded so its existing design stays intact. This fallback lets queued articles inherit the design without publishing them early. For new articles, include the shared chrome and stylesheet statically as well. `download.html` includes the static design directly and retains its existing automatic store routing.
-
-Use restrained gradients in page introductions, cards and callouts; keep long article paragraphs on a calm background. Preserve article headings, authors, dates, sources, schema, anchors, checklists and native details controls. Keep CTA text readable on both dark and light backgrounds. Shared motion honors reduced-motion preferences.
-
-Validation for this rollout: all 32 published pages were checked at 1440, 768, 390 and 320 pixels (128 combinations), including overflow, header/footer uniqueness, mobile menus and analytics preferences. Article schema and local links/assets were checked; representative screenshots were reviewed. Legacy-template upgrading and the four How It Works demo workflows were rechecked independently.
+Do not load the archived redesign's runtime header replacement or theme stylesheets. Retain the guide download contrast rules, mobile About layout and both store destinations. The two additional pages keep their own product and demo styles. Keep article dates, authors, content, schema and links intact when changing the layout.
